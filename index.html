@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Mobile App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#667eea">
+    <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📱 My Mobile App</h1>
+            <p>Simple, clean, and mobile-optimized</p>
+        </header>
+
+        <div class="card-grid">
+            <div class="card">
+                <h3><span class="icon">🚀</span> Quick Actions</h3>
+                <p>Tap the buttons below to perform common tasks quickly and efficiently.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-number" id="clicks">0</span>
+                        <span class="stat-label">Clicks</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" id="time">00:00</span>
+                        <span class="stat-label">Time</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3><span class="icon">📊</span> Dashboard</h3>
+                <p>Monitor your activity and track progress with real-time updates.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-number">12</span>
+                        <span class="stat-label">Tasks</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">85%</span>
+                        <span class="stat-label">Complete</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3><span class="icon">⚡</span> Performance</h3>
+                <p>Optimized for mobile devices with smooth animations and responsive design.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-number">Fast</span>
+                        <span class="stat-label">Load Time</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">A+</span>
+                        <span class="stat-label">Mobile Score</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="button-group">
+            <button class="btn" onclick="handleAction('primary')">Primary Action</button>
+            <button class="btn" onclick="handleAction('secondary')">Secondary</button>
+            <button class="btn" onclick="resetCounters()">Reset</button>
+            <button class="btn" onclick="installApp()" id="installBtn" style="display: none;">Install App</button>
+        </div>
+
+        <footer class="footer">
+            <p>Built for mobile • Responsive Design • Touch Optimized</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
